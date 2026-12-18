@@ -1,0 +1,14 @@
+{
+  "cli": { "version": ">= 12.0.0" },
+  "build": {
+    "preview": {
+      "distribution": "internal",
+      "android": { "buildType": "apk" },
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://GANTI-DENGAN-URL-BACKEND-VERCEL-ANDA.vercel.app"
+      }
+    },
+    "development": { "developmentClient": true, "distribution": "internal" },
+    "production": { "android": { "buildType": "apk" } }
+  }
+}
